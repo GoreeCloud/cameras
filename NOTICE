@@ -1,0 +1,6 @@
+GoreeCloud Cameras
+Copyright 2026 GoreeCloud
+
+Original source: Apache License 2.0.
+Includes GoreeCloud UI v1.0.0 (MIT), unchanged upstream package distributed with its license and SHA256SUMS. Source: https://github.com/GoreeCloud/gc-ui/releases/tag/v1.0.0 ; source revision 31513cd3fd72c760b4540cd864fd0e0d87446d95.
+React and other dependencies retain their licenses. FFmpeg is a separately installed executable, not bundled.
